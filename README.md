@@ -69,4 +69,4 @@ Não é preciso rodar `npm install`: o `package.json` não declara dependências
 
 ## Licença
 
-O `package.json` declara a licença ISC. Não há arquivo de licença neste repositório.
+Este projeto está sob a licença MIT.
